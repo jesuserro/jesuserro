@@ -3,11 +3,11 @@
 meta:
   variants:
     full:
-      headline: Senior Backend Developer | Machine Learning | Data Analytics
+      headline: Senior Software Developer | Agentic AI & Automation | Data Engineering
     it:
-      headline: Senior Backend Developer | Data Engineering | Machine Learning
+      headline: Senior Software Developer | Agentic AI & Automation | Data Engineering
     it_core:
-      headline: Senior Backend Developer | Data Platforms | Developer Tooling
+      headline: Senior Backend Developer | Data Platforms & Harness Engineering
     ecommerce_ai:
       headline: Senior Software Engineer | eCommerce Systems, Automation & AI
     ita:
@@ -39,7 +39,7 @@ meta:
 cv:
   name: ${CV_NAME}
   photo: ${CV_PHOTO:default}
-  headline: Senior Backend Developer | Machine Learning | Data Analytics
+  headline: Senior Software Developer | Agentic AI & Automation | Data Engineering
   location: ${CV_LOCATION}
   email: ${CV_EMAIL}
   phone: ${CV_PHONE}
@@ -57,9 +57,9 @@ cv:
     summary:
       - text: Born on ${CV_BIRTH_DATE_WITH_AGE}, ${CV_LOCATION}.
         targets: [full, it, it_core, ecommerce_ai, ita, mechanics]
-      - text: Full-stack and backend developer with 25+ years of experience building and maintaining business software systems, internal tools, and customer-facing platforms.
+      - text: Senior software developer with over 20 years of professional experience, including 18 years developing business-critical applications at Centraldereservas.com.
         targets: [full, it, it_core, ecommerce_ai]
-      - text: Currently focused on building product-oriented data and AI workflows, combining pipeline orchestration and automation with machine learning, MCP-enabled tools, and agent-based systems.
+      - text: I build Python APIs and data pipelines, automate operational workflows and develop tools that use test results to guide AI agents.
         targets: [full, it, it_core, ecommerce_ai]
       - text: Agricultural engineering profile with training and hands-on experience in gardening, horticulture, greenhouse work, irrigation systems, garden maintenance, GIS, and watershed analysis with KINEROS.
         targets: [full, ita]
@@ -72,31 +72,27 @@ cv:
 
     experience:
       - company: "IXATU | [ixatu.com](https://www.ixatu.com/)"
-        position: _Administrative Data Operations Assistant_
+        position: _Software and Automation Developer_
         start_date: 2026-05
         location: Ansoáin, Navarre, Spain
         targets: [full, it, it_core, ecommerce_ai]
         highlights:
-          - Supported administrative data operations by recording, updating, reviewing, and organizing business information in internal tools and structured documents.
-          - Assisted with digital documentation workflows, including file organization, templates, lists, tracking sheets, and basic procedure documentation.
-          - Helped maintain operational information related to customers, suppliers, contracts, offers, and internal business processes.
-          - Used Excel and digital tools to prepare, clean, structure, and review data for day-to-day administrative and operational needs.
-          - Contributed to reducing manual workload by supporting repetitive data tasks, improving information order, and following defined internal procedures.
-          - Applied a data-oriented mindset to administrative support, with attention to accuracy, traceability, consistency, and process reliability.
+          - Started in administrative data operations, using Excel to check customer, supplier, contract and offer records and documenting procedures. Moved into software development and automation.
+          - Build Python and FastAPI services over Supabase PostgreSQL, using SQL, REST APIs and Model Context Protocol (MCP) tools.
+          - Develop operational interfaces with React, TypeScript and Vite. Use Docker and GitHub Actions to deliver containers through Azure Container Registry, with OIDC, role-based access control and Azure Key Vault.
+
       - company: "DIFFERENT TRAVEL S.L.U. | [Centraldereservas.com](https://www.centraldereservas.com/)"
-        position: _IT Developer_
+        position: _Senior Full-Stack Software Developer_
         start_date: 2006-04
         end_date: 2024-08
         location: "📍 [Zaragoza, Spain](https://maps.app.goo.gl/JiFgP4i67NAjnnkT8)"
         targets: [full, it, it_core, ecommerce_ai]
         highlights:
-          - Developed and maintained core business applications for Centraldereservas.com, an online travel and booking platform, throughout an 18-year tenure.
-          - Worked across reservation management, wholesale offer mappings, hotel room and board mappings, geographic entities, customer communications, affiliate management, debt control, travel guides, blogs, and internal operational tooling.
-          - Improved and maintained the systems supporting day-to-day reservation workflows, customer and supplier information, automated communications, and other business-critical processes.
-          - Around 2015, temporarily supported the Systems team for approximately two weeks during a team member's absence, working directly under the Head of Systems and gaining limited exposure to payment-gateway-related systems in a business-critical eCommerce environment.
-          - Used shell commands and performed operational and functional checks/testing to verify correct system behaviour after technical interventions.
+          - Developed and maintained Centraldereservas.com booking and back-office applications for 18 years. Worked on reservations, accounting, expenses, collections and overdue accounts in NGES.
+          - Built tools for affiliates, hotel offers and wholesale mappings for rooms and board plans. Worked on travel guides, maps, blogs, automated mailing and customer and supplier records.
+          - Around 2015, covered a Systems team absence for about two weeks under the Head of Systems. Used shell commands and ran functional checks after interventions. I recall limited exposure to payment gateway systems, but the provider and exact duties are unconfirmed.
           - "References: ${REFS_CENTRALDERESERVAS_COM}."
-      
+
       - company: "Remember Me/Memory System | [Remem.me](https://www.remem.me/es/)"
         position: _Software Programmer_
         start_date: 2021-08
@@ -109,15 +105,14 @@ cv:
           - Created the Forum and translations for the Remember Me/Memory System https://forum.remem.me/
           - "References: ${REFS_REMEM_ME}."
 
-      - company: "Libricos S.L. | [Libricos.com](https://www.libricos.com/) (discontinued)"
+      - company: "Libricos (archived personal project) | [Portfolio](https://www.jesuserro.com/proyectos/)"
         position: _Ecommerce Developer_
         start_date: 2020-04
         end_date: 2021-07
         location: Pamplona, Navarre, Spain
         targets: [full, it, ecommerce_ai]
         highlights:
-          - Contributed to an online bookstore and content platform focused on Amazon book sales through literary reviews.
-          - Helped curate engaging review content to connect readers with relevant books and improve discovery.
+          - Built a WordPress bookstore with PHP and MySQL. A plugin supplied catalog data and prices for Amazon affiliate listings. Literary reviews helped readers discover books.
 
       - company: Freelance
         position: _Full-stack Developer_
@@ -126,17 +121,14 @@ cv:
         location: Pamplona, Navarre, Spain
         targets: [full, it]
         highlights:
-          - Developed and maintained open-source projects related to Digital Gardens, Second Brains, and productivity tooling.
-          - Built ObsidianMD plugins, including calendar-oriented features with custom React-based views.
-          - Worked with React, TypeScript, and Node.js to deliver modular and user-friendly solutions.
-          - Explored cross-platform development paths including React, Kotlin Multiplatform, and .NET MAUI.
+          - Developed independent web and productivity tools. Subsequent personal projects include open-source Obsidian plugins, agentic automation and data engineering; see the portfolio and dated project entries.
 
       - company: "Hotel Andia S.L. | [HotelAndia.com](https://www.hotelandia.com/)"
         position: _Front/Back-end Developer_
         start_date: 2003-08
         end_date: 2010-08
         location: 📍 [Orcoyen, Navarre](https://maps.app.goo.gl/zLMoHjBVDvFsnej88)
-        targets: [full, it, it_core]
+        targets: [full, it]
         highlights:
           - Focused primarily on front-end development for multilingual hotel offers and online presentation.
           - Collaborated with design teams to improve usability and website functionality across multiple languages.
@@ -183,7 +175,7 @@ cv:
         start_date: 2008-02
         end_date: 2010-02
         location: 📍 [Zamudio, Bizkaia](https://maps.app.goo.gl/iXMW7dYmV2KNeRMN7)
-        targets: [full, it, it_core]
+        targets: [full, it]
         highlights:
           - Participated in the creation, development, and maintenance of the corporate website for a digital security and data protection company.
           - Helped build a clear, informative, and user-friendly online presence aligned with the company's services.
@@ -204,7 +196,7 @@ cv:
         start_date: 2003-02
         end_date: 2003-10
         location: 📍 [Huarte, Navarre](https://maps.app.goo.gl/sf8tYDWT1LGujKQT9)
-        targets: [full, it, it_core, ita]
+        targets: [full, it, ita]
         highlights:
           - Supported website creation, application testing and technical documentation tasks at the start of his professional career.
           - Contributed to the development of written content for a small book on viticulture and oenology.
@@ -226,7 +218,7 @@ cv:
         start_date: 2001-01
         end_date: 2002-12
         location: Pamplona, Navarre, Spain
-        targets: [full, it, it_core]
+        targets: [full, it]
         highlights:
           - Responsible for the technical aspects of the website, dedicated to providing online legal services at the national level.
           - "References: ${REFS_DERECHOFACIL_NET}."
@@ -284,66 +276,70 @@ cv:
         location: 📍 [Pamplona, Navarre](https://maps.app.goo.gl/WxiEhnBWAiZC4i8C7)
         start_date: 1981
         end_date: 1992
-        targets: [full, it, it_core, ita, mechanics]
+        targets: [full, it, ita, mechanics]
 
     projects:
-      - name: "IXATU Operations"
+      - name: IXATU Market Data
+        targets: [full, it, it_core, ecommerce_ai]
+        summary: The ingestion pipeline checks ZIP archive integrity and SHA checksums for REE and OMIE market data and normalizes historical records for analysis.
+
+      - name: IXATU BackOffice
+        targets: [full, it, it_core, ecommerce_ai]
+        summary: Developing a case management alternative to Teamleader and integrating contract and offer workflows.
+
+      - name: IXATU Operations
         start_date: 2026-08
         targets: [full, it, it_core, ecommerce_ai]
-        summary: Python-based internal operations tooling designed to modernize legacy Microsoft Access interfaces.
-        highlights:
-          - "**Action:** Developed new Python-based operational panels and forms over the existing business database."
-          - "**Context:** Focused on progressively replacing legacy Microsoft Access interfaces while preserving existing business data and workflows."
-          - "**Result:** Created a path toward more maintainable internal tools and incremental modernization of day-to-day operations."
+        summary: Replacing Microsoft Access interfaces incrementally with Python panels and forms for supplies, customers, notices, contracts and expirations while retaining existing data and workflows.
 
-      - name: "IXATU Billing"
+      - name: IXATU Billing
         start_date: 2026-07
         targets: [full, it, it_core, ecommerce_ai]
-        summary: Browser-automation tooling for recurring invoice retrieval workflows.
-        highlights:
-          - "**Action:** Developed browser-assisted invoice download automation using Playwright."
-          - "**Context:** Worked with Chrome DevTools Protocol (CDP) and X11-based browser environments for invoice retrieval workflows."
-          - "**Result:** Automated repetitive invoice-download steps and reduced manual operational work."
+        summary: Automated recurring invoice downloads using Playwright and Chrome DevTools Protocol (CDP) in an X11 browser environment.
 
-      - name: "IXATU Platform"
+      - name: IXATU Platform
         start_date: 2026-06
         targets: [full, it, it_core, ecommerce_ai]
-        summary: Internal data-platform modernization initiative moving legacy energy-sector data from Azure SQL toward PostgreSQL.
-        highlights:
-          - "**Action:** Worked on modernizing an existing Azure SQL data environment toward PostgreSQL."
-          - "**Context:** Designed separate PostgreSQL environments for production, sanitized AI-assisted analysis, and development scenarios with reusable fixtures."
-          - "**Result:** Defined a safer, more reproducible, and maintainable data foundation for modern operational and AI-assisted workflows."
+        summary: Worked on the transition from Azure SQL to PostgreSQL. Designed separate environments for production, sanitized AI-assisted analysis and development with reusable fixtures.
 
-      - name: "Energy Offer Comparison Engine"
+      - name: Energy Offer Comparison Engine
         start_date: 2026-05
         targets: [full, it, it_core, ecommerce_ai]
-        summary: Decision-support application for comparing electricity offers against customer consumption and existing contract conditions.
-        highlights:
-          - "**Action:** Built a comparison workflow to estimate and compare the cost of energy offers from different retailers."
-          - "**Context:** Modeled consumption, time periods, contracted power, pricing models, discounts, penalties, and other contract conditions using a Python-based prototype with tests and fixtures."
-          - "**Result:** Created a reproducible workflow for comparing offers and reducing manual analysis."
+        summary: Built a Python prototype with tests and fixtures to compare electricity tariffs against consumption and existing contracts, accounting for time periods, contracted power, pricing models, discounts and penalties.
 
-      - name: "AI-Powered Dotfiles | [GitHub: jesuserro/dotfiles](https://github.com/jesuserro/dotfiles)"
-        start_date: 2026-01
+      - name: "WorkstationKit | [GitHub](https://github.com/jesuserro/workstationkit)"
         targets: [full, it, it_core, ecommerce_ai]
-        summary: AI-augmented developer workstation built as code for reusable, secure, and production-oriented engineering workflows. Repository https://github.com/jesuserro/dotfiles
-        highlights:
-          - "**Action:** Designed and developed an AI-augmented developer workstation across OpenCode, Cursor, Codex, and Claude."
-          - "**Context:** Built a dotfiles repository combining MCP-based AI assistants, reusable agent skills, and declarative workstation setup with Chezmoi, SOPS, and Age."
-          - "**Result:** Created `developer environment as code` for infrastructure, traceability, observability, automation, and AI-assisted workflows."
+        summary: Replaced my earlier dotfiles with a reproducible developer workstation using Nix, Home Manager and SOPS with age.
+
+      - name: "DevXKit | [GitHub](https://github.com/jesuserro/devxkit)"
+        targets: [full, it, it_core, ecommerce_ai]
+        summary: Python CLI that coordinates agent sessions and CI through GitHub workflows. Uses evidence from checks such as Playwright tests to decide whether work can proceed.
+
+      - name: "HEC | [Portfolio](https://www.jesuserro.com/proyectos/)"
+        targets: [full, it, it_core]
+        summary: Integrates Herdr with agent sessions, Git worktrees and CI. Operational telemetry tracks runs.
+
+      - name: "Sacra73 | [sacra73.com](https://sacra73.com/)"
+        targets: [full, it, it_core]
+        summary: Bilingual Bible corpus with structured indices and explainable relationships between people, events and places. Built with Python, PostgreSQL, PostGIS and Astro.
+
+      - name: "LibraryData | [Jesús Erro](https://www.jesuserro.com/)"
+        targets: [full, it, it_core, ecommerce_ai]
+        summary: Ingests book records and resolves bibliographic identities in Neon Postgres. The jesuserro.com website reads the resulting data and handles publishing separately.
+
+      - name: AI-Powered Dotfiles (superseded by WorkstationKit)
+        start_date: 2026-01
+        targets: [full, it, ecommerce_ai]
+        summary: Configured OpenCode, Cursor, Codex and Claude with MCP tools and reusable agent skills using Chezmoi, SOPS and age.
 
       - name: "Automated Books Pipeline | Medallion MDM ETL | [GitHub: jesuserro/books-etl-pipeline](https://github.com/jesuserro/books-etl-pipeline)"
         start_date: 2025-04
         targets: [full, it, it_core]
-        summary: Modern books data platform for multi-source ingestion, enrichment, and serving using incremental ETL and lakehouse architecture.
-        highlights:
-          - "**Action:** Designed and developed a modern books data platform to ingest, enrich, and serve multi-source book data through incremental pipelines and lakehouse-based architecture."
-          - "**Context:** Built with Python and Dagster using a medallion model (RAW -> SRC -> MDM -> GOLD), Apache Iceberg, PostgreSQL, Trino, FastAPI, and observability tooling including OpenTelemetry, Prometheus, and Grafana."
-          - "**Result:** Created a more traceable, maintainable, and scalable data platform with reliable identity resolution, reproducible transformations, and production-style data engineering practices."
+        summary: Built incremental pipelines for book ingestion, identity resolution and enrichment using Python, Dagster and a medallion architecture. Used Apache Iceberg, PostgreSQL, Trino and FastAPI with OpenTelemetry, Prometheus and Grafana.
 
       - name: "BiblioNLP | [GitHub: jesuserro/BiblioNLP-Automatic-Tagging-Semantic-Book-Search](https://github.com/jesuserro/BiblioNLP-Automatic-Tagging-Semantic-Book-Search)"
         date: 2025-04
-        targets: [full, it, it_core]
+        targets: [full, it]
         summary: AI-powered NLP platform for automatic tagging, sentiment analysis, clustering, and semantic recommendation of books.
         highlights:
           - "**Action:** Built multilabel tagging pipelines with SentenceTransformers and Logistic Regression."
@@ -377,9 +373,9 @@ cv:
           - "**Context:** Used Python, scikit-learn, XGBoost, Matplotlib, Jinja2, and WeasyPrint for a portable deployment-ready solution."
           - "**Result:** Automated HTML and PDF reports with embedded visualizations, metrics, and feature importance analysis."
 
-      - name: "Vanguard A/B Test Analysis | [GitHub: jesuserro/ab-testing-ui-redesign-vanguard](https://github.com/jesuserro/ab-testing-ui-redesign-vanguard)"    
+      - name: "Vanguard A/B Test Analysis | [GitHub: jesuserro/ab-testing-ui-redesign-vanguard](https://github.com/jesuserro/ab-testing-ui-redesign-vanguard)"
         date: 2025-03
-        targets: [full, it, it_core]
+        targets: [full, it]
         summary: Data analysis project evaluating the impact of a redesigned user interface on customer experience and completion outcomes.
         highlights:
           - "**Action:** Conducted data cleaning, exploratory analysis, hypothesis testing, and KPI design."
@@ -436,11 +432,7 @@ cv:
         start_date: 2023-06
         end_date: 2024-09
         targets: [full, it]
-        summary: Obsidian plugin for generating structured notes such as daily notes, anniversaries, memorable moments, and captured content.
-        highlights:
-          - "**Action:** Built Obsidian plugin for generating structured notes such as daily notes, anniversaries, memorable moments, and captured content."
-          - "**Context:** Using React, TypeScript, and Node.js to create modular developer-friendly components."
-          - "**Result:** Extended the Obsidian ecosystem with event-oriented note creation and future calendar-based navigation."
+        summary: Built an Obsidian plugin with React, TypeScript and Node.js to generate daily notes, anniversaries, memorable moments and other structured entries. Planned calendar navigation.
 
       - name: "KindTocs | [GitHub: jesuserro/kindtocs](https://github.com/jesuserro/kindtocs)"
         start_date: 2021-11
@@ -658,7 +650,7 @@ cv:
 
       - institution: Government of Navarre Occupational Training Center
         area: Excel VBA and DAO Programming
-        location: 📍 [Chantrea, Pamplona](hhttps://maps.app.goo.gl/Ht3WdxNXTV6RMScr8)
+        location: 📍 [Chantrea, Pamplona](https://maps.app.goo.gl/Ht3WdxNXTV6RMScr8)
         date: 2000-12
         targets: [full, it]
         highlights:
@@ -670,7 +662,7 @@ cv:
         location: 📍 [Cizur Mayor, Navarre](https://maps.app.goo.gl/6cizrwaWNjtUTJaV8)
         start_date: 2000-03
         end_date: 2000-06
-        targets: [full, it, itcore]
+        targets: [full, it]
         highlights:
           - 300-hour INEM training program in Visual Basic 6.0 and database-oriented development.
           - Covered relational databases, ADO, DAO, SQL, reporting with Crystal Reports, and Windows APIs.
@@ -709,25 +701,37 @@ cv:
           - Relevant to technical, agricultural, and operational roles involving quality, sustainability, and environmental awareness.
 
     skills:
-      - label: AI, Machine Learning & Data Science
+      - label: Backend & APIs
         targets: [full, it, it_core, ecommerce_ai]
-        details: Python, scikit-learn, TensorFlow, Keras, XGBoost, NLP, LLM Workflows, Prompt Engineering, Feature Engineering, ML Pipelines
+        details: Python, FastAPI, REST APIs, SQL, PostgreSQL, Supabase, Git
 
-      - label: Data Engineering, PostgreSQL & Analytics
+      - label: Data Engineering
         targets: [full, it, it_core, ecommerce_ai]
-        details: PostgreSQL, SQL, pandas, NumPy, ETL, Data Pipelines, Incremental Processing, Data Lineage, EDA, A/B Testing, Tableau, Matplotlib, Seaborn, Plotly, Dashboards
+        details: ETL, Incremental Pipelines, Data Lineage, Dagster, Apache Iceberg, Trino, PostGIS, pandas, NumPy
 
-      - label: AI Infrastructure & Observability
+      - label: Automation & AI
         targets: [full, it, it_core, ecommerce_ai]
-        details: AI Agents, Model Context Protocol (MCP), AI Orchestration, OpenTelemetry, Grafana, Prometheus, Docker, CI/CD, Configuration as Code
+        details: Agentic Workflows, Harness Engineering, Model Context Protocol (MCP), Playwright, CDP, LLM Workflows, Prompt Engineering
 
-      - label: React, TypeScript & Product Development
+      - label: Platform & Delivery
         targets: [full, it, it_core, ecommerce_ai]
-        details: React, TypeScript, JavaScript, Node.js, Streamlit, FastAPI
+        details: Linux, Nix, Home Manager, Docker, GitHub Actions, CI/CD, Azure Container Registry, Key Vault, OIDC, RBAC, SOPS, age
 
-      - label: Architecture & Engineering Practices
+      - label: Observability & Design
         targets: [full, it, it_core, ecommerce_ai]
-        details: Data Platform Architecture, Modular Systems, API Design, Observability, Configuration as Code, Developer Tooling, TDD, DDD, Git
+        details: OpenTelemetry, Grafana, Prometheus, API Design, Modular Systems, Configuration as Code, TDD, DDD
+
+      - label: Web Development
+        targets: [full, it, it_core, ecommerce_ai]
+        details: React, TypeScript, Vite, JavaScript, Node.js, Streamlit
+
+      - label: Machine Learning & Analytics
+        targets: [full, it, it_core, ecommerce_ai]
+        details: scikit-learn, TensorFlow, Keras, XGBoost, NLP, Feature Engineering, ML Pipelines, EDA, A/B Testing, Tableau, Matplotlib, Seaborn, Plotly, Dashboards
+
+      - label: Cross-platform Development
+        targets: [full, it]
+        details: .NET MAUI, .NET 8, SQLite, MVVM, exploration of Kotlin Multiplatform
 
       - label: Legacy Web Technologies
         targets: [full, it, ecommerce_ai]

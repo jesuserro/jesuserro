@@ -191,8 +191,10 @@ def strip_helper_fields(entry):
 
 
 def get_photo_for_variant(variant: str, env: dict[str, str]) -> str:
+    if (ROOT / "images" / "jesus_erro_current.png").is_file():
+        return "../images/jesus_erro_current.png"
+
     base_path = env.get("CV_PHOTO") or "../images/jesus_erro_2019.png"
-    base_stem = Path(base_path).stem
     suffix = VARIANT_PHOTO_SUFFIXES.get(variant, "")
     year = DEFAULT_PHOTO_YEAR
 
