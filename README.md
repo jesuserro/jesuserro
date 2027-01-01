@@ -21,12 +21,23 @@
   </a>
 </div>
 
-# 💻 Senior Developer | <img src="https://raw.githubusercontent.com/github/explore/master/topics/python/python.png" alt="Python Icon" width="20px" style="vertical-align: middle;"/> Data Analyst | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/240px-ChatGPT_logo.svg.png" alt="ChatGPT Icon" width="20px" style="vertical-align: middle;"/>  Machine Learning
+# Senior Software Developer | Agentic AI & Automation | Data Engineering
+
+## Current projects
+
+- [WorkstationKit](https://github.com/jesuserro/workstationkit) replaces my earlier dotfiles with a reproducible developer workstation built with Nix and Home Manager. SOPS and age protect secrets.
+- [DevXKit](https://github.com/jesuserro/devxkit) is a Python CLI that coordinates agents and CI in GitHub workflows. It uses evidence from checks such as Playwright tests to decide whether work can proceed.
+- [HEC](https://www.jesuserro.com/proyectos/) connects Herdr to agent sessions, Git worktrees and CI, with telemetry for monitoring runs.
+- [Sacra73](https://sacra73.com/) indexes a bilingual Bible corpus and explains connections between people, events and places using Python, PostgreSQL, PostGIS and Astro.
+- LibraryData ingests book records and resolves bibliographic identities in Neon Postgres. [jesuserro.com](https://www.jesuserro.com/) reads and publishes the resulting data separately.
+- [ObsiGen](https://github.com/jesuserro/obsigen) generates structured notes in Obsidian for daily entries, anniversaries and memorable moments.
+
+[Explore the project portfolio](https://www.jesuserro.com/proyectos/)
 
 ## 📄 CV
 
-- **Source of truth:** `cv/master/jesus_erro_cv_master.yaml`
-- **Render:** `./render.sh`
+- Edit `cv/master/jesus_erro_cv_master.yaml` and run `./render.sh` to build all six variants.
+- To use one portrait across all variants, place a PNG at `images/jesus_erro_current.png` in your local checkout. Git ignores this path. When it is absent, the generator checks the legacy 2019 portrait for each variant before falling back to `CV_PHOTO` or the default path.
 
 ## 🌟 Featured Projects
 
